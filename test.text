@@ -1,0 +1,7 @@
+pharmacy
+api ai
+
+
+
+to run server web 
+python -m http.server 5500
